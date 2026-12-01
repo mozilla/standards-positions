@@ -16172,16 +16172,20 @@
   "1493": {
     "issue": 1493,
     "position": null,
-    "venues": [],
+    "venues": [
+      "W3C"
+    ],
     "concerns": [],
-    "topics": [],
+    "topics": [
+      "API"
+    ],
     "title": "PaymentRequest API",
     "url": "https://w3c.github.io/payment-request/",
     "explainer": null,
-    "web-feature": null,
+    "web-feature": "payment-request",
     "mdn": "https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API",
     "caniuse": null,
-    "bug": null,
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1318984",
     "webkit": null
   }
 }
