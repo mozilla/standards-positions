@@ -16187,5 +16187,20 @@
     "caniuse": null,
     "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1318984",
     "webkit": null
+  },
+  "1495": {
+    "issue": 1495,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "CSSOM View GeometryUtils",
+    "url": "https://drafts.csswg.org/cssom-view/#the-geometryutils-interface",
+    "explainer": "https://gist.github.com/jogibear9988/8420264d0911ce6c5aab0ac5cda0744e",
+    "web-feature": "dom-geometry",
+    "mdn": "https://developer.mozilla.org/en-US/docs/Web/API/CSSOM_view_API",
+    "caniuse": null,
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1107559",
+    "webkit": null
   }
 }
