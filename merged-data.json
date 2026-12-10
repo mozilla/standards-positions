@@ -16202,5 +16202,20 @@
     "caniuse": null,
     "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1107559",
     "webkit": null
+  },
+  "1496": {
+    "issue": 1496,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "CSP webrtc directive",
+    "url": "https://w3c.github.io/webappsec-csp/#directive-webrtc",
+    "explainer": null,
+    "web-feature": null,
+    "mdn": null,
+    "caniuse": null,
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1783489",
+    "webkit": "https://github.com/WebKit/standards-positions/issues/749"
   }
 }
