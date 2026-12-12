@@ -16217,5 +16217,20 @@
     "caniuse": null,
     "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1783489",
     "webkit": "https://github.com/WebKit/standards-positions/issues/749"
+  },
+  "1497": {
+    "issue": 1497,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "IdP-Initiated FedCM: preserving federation with bounce tracking mitigations at scale",
+    "url": "https://github.com/fedidcg/idp-initiated",
+    "explainer": "https://github.com/fedidcg/idp-initiated",
+    "web-feature": "fedcm",
+    "mdn": "https://developer.mozilla.org/en-US/docs/Web/API/FedCM_API",
+    "caniuse": null,
+    "bug": null,
+    "webkit": null
   }
 }
