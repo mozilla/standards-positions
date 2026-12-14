@@ -14783,7 +14783,7 @@
   },
   "1395": {
     "issue": 1395,
-    "position": null,
+    "position": "positive",
     "venues": [
       "W3C"
     ],
@@ -14797,7 +14797,7 @@
     "web-feature": null,
     "mdn": null,
     "caniuse": null,
-    "bug": "https://crbug.com/476646486",
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=2004487",
     "webkit": "https://github.com/WebKit/standards-positions/issues/654"
   },
   "1396": {
