@@ -11671,19 +11671,17 @@
   },
   "1181": {
     "issue": 1181,
-    "position": "neutral",
+    "position": "positive",
     "venues": [],
-    "concerns": [
-      "use cases"
-    ],
+    "concerns": [],
     "topics": [],
-    "title": "The `interestfor` attribute",
+    "title": "The Interest Invokers API",
     "url": "https://github.com/whatwg/html/pull/11006",
     "explainer": "https://open-ui.org/components/interest-invokers.explainer/",
     "web-feature": null,
-    "mdn": null,
-    "caniuse": null,
-    "bug": null,
+    "mdn": "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API/Using_interest_invokers",
+    "caniuse": "https://caniuse.com/wf-interest-invokers",
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=1984699",
     "webkit": "https://github.com/WebKit/standards-positions/issues/464"
   },
   "1182": {
