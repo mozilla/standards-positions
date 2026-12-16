@@ -16234,5 +16234,20 @@
     "caniuse": null,
     "bug": null,
     "webkit": null
+  },
+  "1498": {
+    "issue": 1498,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "CSS `prefers-bold-text` media query",
+    "url": "https://drafts.csswg.org/mediaqueries-5/#prefers-bold-text",
+    "explainer": "https://github.com/gregoryd/prefers-bold-text/blob/main/prefers-bold-text%20Explainer.md",
+    "web-feature": null,
+    "mdn": null,
+    "caniuse": null,
+    "bug": null,
+    "webkit": "https://github.com/WebKit/standards-positions/issues/751"
   }
 }
