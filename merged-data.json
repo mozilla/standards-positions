@@ -16249,5 +16249,20 @@
     "caniuse": null,
     "bug": null,
     "webkit": "https://github.com/WebKit/standards-positions/issues/751"
+  },
+  "1499": {
+    "issue": 1499,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "voiceIsolationEffort in MediaStreamTrackAudioStats",
+    "url": "https://w3c.github.io/mediacapture-extensions/#dom-mediastreamtrackaudiostats-voiceisolationeffort",
+    "explainer": "https://github.com/explainers-by-googlers/voice-isolation-effort",
+    "web-feature": "media-capture",
+    "mdn": null,
+    "caniuse": null,
+    "bug": null,
+    "webkit": "https://github.com/WebKit/standards-positions/issues/753"
   }
 }
