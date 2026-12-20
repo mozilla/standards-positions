@@ -16264,5 +16264,20 @@
     "caniuse": null,
     "bug": null,
     "webkit": "https://github.com/WebKit/standards-positions/issues/753"
+  },
+  "1500": {
+    "issue": 1500,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "MediaStream Image Capture",
+    "url": "https://w3c.github.io/mediacapture-image/",
+    "explainer": null,
+    "web-feature": null,
+    "mdn": "https://developer.mozilla.org/en-US/docs/Web/API/ImageCapture",
+    "caniuse": "https://caniuse.com/imagecapture",
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=888177",
+    "webkit": null
   }
 }
