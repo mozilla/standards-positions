@@ -6570,21 +6570,6 @@
     "bug": null,
     "webkit": null
   },
-  "720": {
-    "issue": 720,
-    "position": null,
-    "venues": [],
-    "concerns": [],
-    "topics": [],
-    "title": "Revisiting negative positions through Add-On Gating",
-    "url": null,
-    "explainer": null,
-    "web-feature": null,
-    "mdn": null,
-    "caniuse": null,
-    "bug": null,
-    "webkit": null
-  },
   "722": {
     "issue": 722,
     "position": "positive",
