@@ -12987,8 +12987,10 @@
   },
   "1277": {
     "issue": 1277,
-    "position": null,
-    "venues": [],
+    "position": "neutral",
+    "venues": [
+      "W3C"
+    ],
     "concerns": [],
     "topics": [],
     "title": "Extend CSP script-src hashes",
