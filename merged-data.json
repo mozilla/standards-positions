@@ -9627,10 +9627,14 @@
   },
   "1008": {
     "issue": 1008,
-    "position": null,
-    "venues": [],
+    "position": "positive",
+    "venues": [
+      "W3C"
+    ],
     "concerns": [],
-    "topics": [],
+    "topics": [
+      "API"
+    ],
     "title": "Snap Events",
     "url": "https://drafts.csswg.org/css-scroll-snap-2/#snap-events",
     "explainer": "https://github.com/argyleink/ScrollSnapExplainers/tree/main/js-snapChanged",
@@ -12994,12 +12998,12 @@
     "concerns": [],
     "topics": [],
     "title": "Extend CSP script-src hashes",
-    "url": "https://github.com/w3c/webappsec-csp/compare/main...carlosjoan91:webappsec-csp:main",
+    "url": "https://github.com/w3c/webappsec-csp/pull/784",
     "explainer": "https://github.com/explainers-by-googlers/script-src-v2/blob/main/README.md",
     "web-feature": null,
     "mdn": null,
     "caniuse": null,
-    "bug": null,
+    "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=2081112",
     "webkit": null
   },
   "1278": {
@@ -16111,7 +16115,7 @@
   },
   "1490": {
     "issue": 1490,
-    "position": null,
+    "position": "positive",
     "venues": [
       "WHATWG"
     ],
@@ -16182,7 +16186,9 @@
     "position": null,
     "venues": [],
     "concerns": [],
-    "topics": [],
+    "topics": [
+      "API"
+    ],
     "title": "CSSOM View GeometryUtils",
     "url": "https://drafts.csswg.org/cssom-view/#the-geometryutils-interface",
     "explainer": "https://gist.github.com/jogibear9988/8420264d0911ce6c5aab0ac5cda0744e",
