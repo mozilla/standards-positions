@@ -16272,5 +16272,20 @@
     "caniuse": "https://caniuse.com/imagecapture",
     "bug": "https://bugzilla.mozilla.org/show_bug.cgi?id=888177",
     "webkit": null
+  },
+  "1501": {
+    "issue": 1501,
+    "position": null,
+    "venues": [],
+    "concerns": [],
+    "topics": [],
+    "title": "Blocking Ad Script Main Frame Navigations Without User Activation",
+    "url": null,
+    "explainer": "https://github.com/explainers-by-googlers/gestureless-ad-navigation-intervention",
+    "web-feature": null,
+    "mdn": null,
+    "caniuse": null,
+    "bug": null,
+    "webkit": null
   }
 }
